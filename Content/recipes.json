@@ -1,0 +1,102 @@
+[
+  {
+    "Name": "PICARETA DE MADEIRA",
+    "Product": 0,
+    "Quantity": 0,
+    "Wood": 4,
+    "Stone": 0,
+    "Iron": 0,
+    "Level": 1,
+    "Station": 0
+  },
+  {
+    "Name": "BANCADA",
+    "Product": 10,
+    "Quantity": 1,
+    "Wood": 4,
+    "Stone": 0,
+    "Iron": 0,
+    "Level": 0,
+    "Station": 0
+  },
+  {
+    "Name": "PICARETA DE PEDRA",
+    "Product": 0,
+    "Quantity": 0,
+    "Wood": 2,
+    "Stone": 5,
+    "Iron": 0,
+    "Level": 2,
+    "Station": 10
+  },
+  {
+    "Name": "TOCHA",
+    "Product": 6,
+    "Quantity": 5,
+    "Wood": 1,
+    "Stone": 0,
+    "Iron": 0,
+    "Level": 0,
+    "Station": 0
+  },
+  {
+    "Name": "PLATAFORMA",
+    "Product": 7,
+    "Quantity": 4,
+    "Wood": 1,
+    "Stone": 0,
+    "Iron": 0,
+    "Level": 0,
+    "Station": 0
+  },
+  {
+    "Name": "PORTA",
+    "Product": 8,
+    "Quantity": 1,
+    "Wood": 3,
+    "Stone": 0,
+    "Iron": 0,
+    "Level": 0,
+    "Station": 10
+  },
+  {
+    "Name": "CADEIRA",
+    "Product": 11,
+    "Quantity": 1,
+    "Wood": 2,
+    "Stone": 0,
+    "Iron": 0,
+    "Level": 0,
+    "Station": 10
+  },
+  {
+    "Name": "MESA",
+    "Product": 17,
+    "Quantity": 1,
+    "Wood": 4,
+    "Stone": 0,
+    "Iron": 0,
+    "Level": 0,
+    "Station": 10
+  },
+  {
+    "Name": "FORNO",
+    "Product": 16,
+    "Quantity": 1,
+    "Wood": 0,
+    "Stone": 8,
+    "Iron": 0,
+    "Level": 0,
+    "Station": 10
+  },
+  {
+    "Name": "PICARETA DE FERRO",
+    "Product": 0,
+    "Quantity": 0,
+    "Wood": 2,
+    "Stone": 0,
+    "Iron": 4,
+    "Level": 3,
+    "Station": 16
+  }
+]
